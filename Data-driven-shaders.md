@@ -1,5 +1,3 @@
-# Data-Driven Shaders
-
 Since 1.7.2, Minecraft includes a full system to load and use post process shaders. They were at first accessible from a `Super Secret Settings` button, which has since been removed. Currently, they are used when spectating creepers, endermen, or spiders, as well as to render glowing entities' outline.
 
 A post process shader is defined by a JSON file, generally found in `assets/{domain}/shaders/post/`.  This JSON file describes the intermediary framebuffers used by the shader effect, as well as the various passes the effect is made of. 

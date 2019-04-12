@@ -1,5 +1,3 @@
-# Understanding Post Process Shaders
-
 *Preamble: this document is not a A-Z guide for writing shaders. It only pretends to explain the basic principles behind minecraft's post process shaders.*
 
 When the game is rendered each frame, it is not drawn directly onto the screen. Rather, it is more like it draws shapes onto a canvas<a href="#note-framebuffer"><sup>[1]</sup></a> , layer over layer, before copying the result onto your screen. Just like the canvas' content can be drawn onto the screen, it can be drawn onto another canvas. A shader lets you give instructions describing how the drawing will get copied from one canvas to another. Because shaders are run on the GPU, they are optimized for image processing, letting you render impressive effects at a much lower performance cost. The downside is that shaders do not have direct access to code and variables from the java application, so every data needed in the shader must be uploaded to the GPU first. <sub>~~Also, maths~~</sub>.
