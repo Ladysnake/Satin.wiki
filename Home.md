@@ -1,3 +1,15 @@
-Welcome to the Satin wiki!
+## Welcome to the Satin wiki!
 
-This wiki provides resources to help understand Satin's features and use them in fancy graphical effects. For a basic overview of Satin, you can look at [the repository's readme](https://github.com/Ladysnake/Satin/blob/master/README.md).
+This wiki provides resources to help understand Satin's features and use them in fancy graphical effects. 
+
+Satin is a Shader Library for [Fabric](https://fabricmc.net/) targeting Minecraft 1.14 and above, including snapshots. For a basic overview of Satin, you can look at [the repository's readme](https://github.com/Ladysnake/Satin/blob/master/README.md).
+
+### Documentation
+
+- [Data driven shaders documentation](./Data-driven-shaders.md)
+  - [Post Process Shader format specification](./Post-Process-Shader-format.md)
+  - [Shader Pass format specification](./Shader-Pass-format.md)
+
+### Examples
+
+- [Satin test mods](https://github.com/Ladysnake/Satin/tree/master/test_mods)
