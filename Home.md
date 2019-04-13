@@ -4,6 +4,10 @@ This wiki provides resources to help understand Satin's features and use them in
 
 Satin is a Shader Library for [Fabric](https://fabricmc.net/) targeting Minecraft 1.14 and above, including snapshots. For a basic overview of Satin, you can look at [the repository's readme](https://github.com/Ladysnake/Satin/blob/master/README.md).
 
+### Introduction
+
+- [[Understanding Post Process Shaders|Understanding-Post-Process-Shaders]]
+
 ### Documentation
 
 - [[Data driven shaders documentation|Data-driven-shaders]]
