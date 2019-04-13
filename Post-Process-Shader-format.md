@@ -72,11 +72,9 @@ The most basic non-empty post process definition is as follows:
 If you render this shader, you should see absolutely nothing out of the ordinary. This is because `blit` simply copies the content of the input framebuffer into the output framebuffer. Thus, this shader effect just copies the main framebuffer's texture into an intermediary `swap` target and back. However, `blit` has a `ColorModulate` uniform that we can use to alter the resulting color:
 
 ```json
-{
     "uniforms": [
         { "name": "ColorModulate", "values": [ 1.0, 0.4, 0.7, 1.0 ]}
     ]
-}
 ```
 
 Adding the above value to one of the passes will make you see the world in pink!
