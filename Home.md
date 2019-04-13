@@ -6,9 +6,9 @@ Satin is a Shader Library for [Fabric](https://fabricmc.net/) targeting Minecraf
 
 ### Documentation
 
-- [Data driven shaders documentation](./Data-driven-shaders)
-  - [Post Process Shader format specification](./Post-Process-Shader-format)
-  - [Shader Pass format specification](./Shader-Pass-format)
+- [[Data driven shaders documentation|Data-driven-shaders]]
+  - [[Post Process Shader format specification|Post-Process-Shader-format]]
+  - [[Shader Pass format specification|Shader-Pass-format]]
 
 ### Examples
 
