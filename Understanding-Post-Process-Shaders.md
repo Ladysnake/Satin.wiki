@@ -8,4 +8,4 @@ A post process shader effect takes the currently rendered frame, draws it to any
 
 Each pass is characterized by a main input framebuffer, an output framebuffer, and a shader program. The shader program takes data from one or more textures (main texture being the input framebuffer), as well as arbitrary data from the java application (called 'uniforms'), and computes the resulting 2D image that will be drawn on the output framebuffer.
 
-If you have little to no experience with shaders, I now recommend you go through [The Book of Shaders](thebookofshaders.com) before proceeding. It is an excellent resource to learn how to write shaders, with an integrated playground. If you want to use another resource to learn, that's fine too. Just try to get a basic feel before working on them for a mod.
+If you have little to no experience with shaders, I now recommend you go through [The Book of Shaders](https://thebookofshaders.com) before proceeding. It is an excellent resource to learn how to write shaders, with an integrated playground. If you want to use another resource to learn, that's fine too. Just try to get a basic feel before working on them for a mod.
