@@ -53,6 +53,10 @@ Satin adds the possibility of using an Identifier format for both fragment and v
 - **blend**: a `BlendState` object indicating how the shader output should blend with the existing texture on the output framebuffer.
 - **cull**: `true` if the pass should use [face culling](https://www.khronos.org/opengl/wiki/Face_Culling), `false` otherwise.
 
+### Default uniforms
+
+There are several uniforms which values will be automatically set each render. You can find all of them in the body of the `PostProcessShader#render` method.
+
 ### Example
 
 This is the `blit` shader definition:
