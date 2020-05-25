@@ -1,3 +1,5 @@
+*This description is based on reverse-engineering of MC 1.14.*
+
 The Shader Pass JSON is defined as an object.
 
 ### Types
