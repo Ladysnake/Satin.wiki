@@ -43,7 +43,7 @@ A uniform is an object with the following mandatory keys:
 ### Mandatory fields
 
 - **vertex**: a string providing the name of a vertex shader file (with the `.vsh` extension omitted) located in `assets/minecraft/shaders/program/`.
-- **fragment**: a string providing the name of a vertex shader file (with the `.vsh` extension omitted) located in `assets/minecraft/shaders/program/`.
+- **fragment**: a string providing the name of a fragment shader file (with the `.fsh` extension omitted) located in `assets/minecraft/shaders/program/`.
 
 Satin adds the possibility of using an Identifier format for both fragment and vertex file locations (`domain:shader_source_file`).
 
