@@ -11,9 +11,11 @@ Can be in one of two forms:
 
 In the case of an object, the following keys are defined:
 
-- **name**: a string identifying a Framebuffer. 
-- **width**: an integer indicating the width of the framebuffer
-- **height**: an integer indicating the height of the framebuffer
+- **name**: a string identifying a Framebuffer
+- **width**: an integer indicating the width of the framebuffer (optional)
+- **height**: an integer indicating the height of the framebuffer (optional)
+- **satin:format**: only available with Satin, can be one of `RGBA8`, `RGBA16`, `RGBA16F`, or `RGBA32F` - refer to the [OpenGL documentation](https://www.khronos.org/opengl/wiki/Image_Format) for more information
+
 
 The target name `minecraft:main` is a reserved identifier automatically provided for every shader effect, and identifies the effect's main target (Minecraft's main framebuffer by default).  A unique framebuffer will otherwise be created for every declared target.
 
