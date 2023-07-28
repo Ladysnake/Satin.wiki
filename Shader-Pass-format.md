@@ -57,7 +57,7 @@ Satin adds the possibility of using an Identifier format for both fragment and v
 
 ### Default uniforms
 
-There are several uniforms which values will be automatically set each render. You can find all of them in the body of the `PostProcessShader#render` method.
+There are several uniforms which values will be automatically set each render. You can find all of them in the body of the `PostEffectPass#render` method.
 
 ### Example
 
